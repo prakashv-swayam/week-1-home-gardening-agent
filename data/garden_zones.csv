@@ -1,0 +1,7 @@
+zone_id,zone_name,space_type,area_sqft,sunlight_hours,sun_window,container_type,container_count,container_depth_in,soil_mix_recipe,drainage_status,current_crop,current_crop_family,status
+Z01,South Balcony Rail & Planters,Balcony,48,6.5,08:30-15:00,Grow Bag,8,14,40% Cocopeat + 35% Vermicompost + 15% Red Soil + 10% Perlite,Good,Cherry Tomato,Solanaceae,Active
+Z02,East Terrace Sunny Patch,Terrace,120,7.5,07:30-15:00,HDPE Grow Bag,12,16,35% Red Soil + 35% Compost + 20% Cocopeat + 10% Neem Cake & Sand,Good,Okra (Bhindi),Malvaceae,Active
+Z03,Basement Car Park (2-Side Open Wall Edge),Basement (Semi-Open),72,3.0,08:00-11:00,Raised Planter Box & Grow Bag,10,12,50% Cocopeat + 30% Vermicompost + 15% Perlite + 5% Neem Cake,Good,Mint (Pudina),Lamiaceae,Active
+Z04,West Parapet Partial Sun Row,Balcony,36,4.5,13:00-17:30,Terracotta Pot,7,12,40% Cocopeat + 30% Leaf Compost + 20% Garden Soil + 10% Coarse Sand,Good,Coriander (Dhaniya),Apiaceae,Active
+Z05,Basement Car Park (Inner Breezeway Corner),Basement (Semi-Open),54,1.5,09:30-11:00,Tiered Stand & Plastic Planter,8,9,55% Cocopeat + 30% Vermicompost + 15% Perlite,Moderate,Palak (Indian Spinach),Amaranthaceae,Active
+Z06,Terrace Pollinator & Rotation Bay,Terrace,80,6.0,08:30-14:30,Grow Bag,10,15,40% Cocopeat + 35% Compost + 15% Red Soil + 10% Perlite,Good,African Marigold,Asteraceae,Active
